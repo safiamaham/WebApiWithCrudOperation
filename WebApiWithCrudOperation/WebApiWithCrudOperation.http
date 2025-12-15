@@ -1,0 +1,6 @@
+@WebApiWithCrudOperation_HostAddress = http://localhost:5207
+
+GET {{WebApiWithCrudOperation_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
